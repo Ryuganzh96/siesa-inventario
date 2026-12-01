@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.7204101">
+  <!-- Proyecto de Visual Studio para el frontend (React + TypeScript con Vite).
+       Solo sirve para abrirlo y arrancarlo desde Visual Studio; npm sigue siendo la fuente de verdad. -->
+  <PropertyGroup>
+    <StartupCommand>npm run dev</StartupCommand>
+    <!-- Compilar la solución no ejecuta "npm run build"; el frontend se sirve con Vite en modo desarrollo. -->
+    <ShouldRunBuildScript>false</ShouldRunBuildScript>
+    <BuildOutputFolder>$(MSBuildProjectDirectory)\dist</BuildOutputFolder>
+  </PropertyGroup>
+</Project>

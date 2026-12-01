@@ -65,6 +65,13 @@ npm run dev
 Abre **http://localhost:5173**. Vite redirige `/api` hacia el backend, así que deben estar
 corriendo los dos.
 
+### Alternativa: Visual Studio 2026
+
+Abre `SiesaInventario.slnx` (en la raíz). Incluye los proyectos del backend y `frontend/frontend.esproj`.
+Elige el perfil de arranque **"Backend + Frontend"** y pulsa **F5**: levanta la API y Vite y permite
+depurar C# y TypeScript a la vez. El proyecto del frontend necesita la carga de trabajo de
+Node.js / JavaScript y TypeScript de Visual Studio.
+
 ### 4. Pruebas automatizadas
 
 ```powershell

@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "Backend + Frontend",
+    "Projects": [
+      {
+        "Path": "backend\\src\\SiesaInventario.Api\\SiesaInventario.Api.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "frontend\\frontend.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

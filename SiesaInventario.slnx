@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/SiesaInventario.Api/SiesaInventario.Api.csproj" />
+    <Project Path="backend/src/SiesaInventario.Aplicacion/SiesaInventario.Aplicacion.csproj" />
+    <Project Path="backend/src/SiesaInventario.Dominio/SiesaInventario.Dominio.csproj" />
+    <Project Path="backend/src/SiesaInventario.Infraestructura/SiesaInventario.Infraestructura.csproj" />
+  </Folder>
+  <Folder Name="/backend/tests/">
+    <Project Path="backend/tests/SiesaInventario.Dominio.Pruebas/SiesaInventario.Dominio.Pruebas.csproj" />
+    <Project Path="backend/tests/SiesaInventario.Integracion.Pruebas/SiesaInventario.Integracion.Pruebas.csproj" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="frontend/frontend.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+</Solution>
