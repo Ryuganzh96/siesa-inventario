@@ -6,4 +6,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <!-- Las operaciones de inventario son internas: solo los documentos del dominio
+         (y sus pruebas) pueden mover existencias. -->
+    <InternalsVisibleTo Include="SiesaInventario.Dominio.Pruebas" />
+  </ItemGroup>
+
 </Project>
