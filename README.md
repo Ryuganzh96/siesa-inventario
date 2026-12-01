@@ -72,6 +72,9 @@ cd backend
 dotnet test
 ```
 
+> En Windows, **detén la API (`Ctrl+C`) antes de correr `dotnet test`**: mientras la API está
+> corriendo, sus DLL quedan bloqueadas y la compilación de las pruebas falla.
+
 - **Pruebas unitarias** (`SiesaInventario.Dominio.Pruebas`, 43 pruebas): reglas de negocio puras.
   No necesitan base de datos.
 - **Pruebas de integración** (`SiesaInventario.Integracion.Pruebas`, 8 pruebas): recorren

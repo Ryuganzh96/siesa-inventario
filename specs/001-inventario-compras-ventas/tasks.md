@@ -63,7 +63,7 @@ Cada tarea (o grupo pequeño) termina en un commit.
 
 - [X] T032 `README.md` (pasos para levantar, qué funciona, pendientes)
 - [X] T033 `DECISIONES.md` (planteamiento, esquema, reglas, decisiones, supuestos, uso de IA)
-- [ ] T034 Verificación final: `dotnet test`, build del frontend, quickstart manual
+- [X] T034 Verificación final: `dotnet test`, build del frontend, quickstart manual
 
 ## Dependencias
 
