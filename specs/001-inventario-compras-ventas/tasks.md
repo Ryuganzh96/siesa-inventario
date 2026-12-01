@@ -53,16 +53,16 @@ Cada tarea (o grupo pequeño) termina en un commit.
 
 ## Phase 8: Frontend
 
-- [ ] T027 Cliente HTTP tipado, layout y navegación
-- [ ] T028 [P] Página Productos (lista, formulario, activar/inactivar)
-- [ ] T029 [P] Página Terceros
-- [ ] T030 Páginas Compras y Ventas (lista, formulario de líneas, confirmar/anular)
-- [ ] T031 Página Kardex e Inicio (resumen)
+- [X] T027 Cliente HTTP tipado, layout y navegación
+- [X] T028 [P] Página Productos (lista, formulario, activar/inactivar)
+- [X] T029 [P] Página Terceros
+- [X] T030 Páginas Compras y Ventas (lista, formulario de líneas, confirmar/anular)
+- [X] T031 Página Kardex e Inicio (resumen)
 
 ## Phase 9: Polish
 
-- [ ] T032 `README.md` (pasos para levantar, qué funciona, pendientes)
-- [ ] T033 `DECISIONES.md` (planteamiento, esquema, reglas, decisiones, supuestos, uso de IA)
+- [X] T032 `README.md` (pasos para levantar, qué funciona, pendientes)
+- [X] T033 `DECISIONES.md` (planteamiento, esquema, reglas, decisiones, supuestos, uso de IA)
 - [ ] T034 Verificación final: `dotnet test`, build del frontend, quickstart manual
 
 ## Dependencias
