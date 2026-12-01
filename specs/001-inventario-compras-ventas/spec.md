@@ -149,8 +149,8 @@ la identificación.
 
 - **FR-001**: El sistema MUST permitir crear, editar, listar e inactivar productos con código
   único, nombre, unidad de medida, precio de venta sugerido y stock mínimo.
-- **FR-002**: El sistema MUST permitir crear, editar y listar proveedores y clientes con
-  identificación única por tipo de tercero.
+- **FR-002**: El sistema MUST permitir crear, editar y listar terceros (proveedores y/o
+  clientes) con identificación única; un mismo tercero puede ser cliente y proveedor.
 - **FR-003**: El sistema MUST permitir registrar compras y ventas con encabezado (tercero, fecha,
   observaciones) y una o más líneas (producto, cantidad, valor unitario).
 - **FR-004**: Cada documento MUST pasar por los estados Borrador → Confirmado → Anulado; solo en
