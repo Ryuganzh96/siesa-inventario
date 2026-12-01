@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SiesaInventario.Api/SiesaInventario.Api.csproj" />
+    <Project Path="src/SiesaInventario.Aplicacion/SiesaInventario.Aplicacion.csproj" />
+    <Project Path="src/SiesaInventario.Dominio/SiesaInventario.Dominio.csproj" />
+    <Project Path="src/SiesaInventario.Infraestructura/SiesaInventario.Infraestructura.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SiesaInventario.Dominio.Pruebas/SiesaInventario.Dominio.Pruebas.csproj" />
+    <Project Path="tests/SiesaInventario.Integracion.Pruebas/SiesaInventario.Integracion.Pruebas.csproj" />
+  </Folder>
+</Solution>
