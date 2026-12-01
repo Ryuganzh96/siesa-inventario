@@ -14,42 +14,42 @@ Cada tarea (o grupo pequeño) termina en un commit.
 
 - [X] T004 `Dominio/Comun`: `EntidadBase`, `ExcepcionDominio`, `Guardas` de validación
 - [X] T005 `Aplicacion/Abstracciones`: `IUnidadDeTrabajo`, `IReloj`, `IGeneradorConsecutivos`, `RecursoNoEncontradoException`, `ConflictoException`
-- [ ] T006 `Infraestructura`: `InventarioDbContext`, conexión Npgsql, `UnidadDeTrabajo`, `RelojSistema`
-- [ ] T007 `Api`: `Program.cs`, OpenAPI/Swagger, CORS para el frontend, `ManejadorExcepciones` → ProblemDetails
+- [X] T006 `Infraestructura`: `InventarioDbContext`, conexión Npgsql, `UnidadDeTrabajo`, `RelojSistema`
+- [X] T007 `Api`: `Program.cs`, OpenAPI/Swagger, CORS para el frontend, `ManejadorExcepciones` → ProblemDetails
 
 ## Phase 3: US1 Catálogo de productos (P1)
 
 - [X] T008 [US1] Entidad `Producto` con invariantes y operaciones de inventario (entrada, salida, reversiones, costo promedio)
 - [X] T009 [P] [US1] Pruebas unitarias de `Producto` (costo promedio ponderado, salida sin stock, reversiones, valor negativo)
-- [ ] T010 [US1] Configuración EF de `Producto` (CHECK existencia >= 0) + repositorio
+- [X] T010 [US1] Configuración EF de `Producto` (CHECK existencia >= 0) + repositorio
 - [X] T011 [US1] `ServicioProductos` + DTOs
-- [ ] T012 [US1] `ProductosController`
+- [X] T012 [US1] `ProductosController`
 
 ## Phase 4: US5 Terceros (P2, requerido por compras/ventas)
 
 - [X] T013 [US5] Entidad `Tercero` + pruebas unitarias
-- [ ] T014 [US5] Configuración EF, repositorio, `ServicioTerceros`, `TercerosController`
+- [X] T014 [US5] Configuración EF, repositorio, `ServicioTerceros`, `TercerosController`
 
 ## Phase 5: US2 Compras (P1)
 
 - [X] T015 [US2] `DocumentoInventario<TLinea>` (estados, líneas, transiciones) y `MovimientoInventario`
 - [X] T016 [US2] Entidades `Compra`/`LineaCompra` con `Confirmar` y `Anular`
 - [X] T017 [P] [US2] Pruebas unitarias de compras (transiciones, inmutabilidad, anulación bloqueada)
-- [ ] T018 [US2] Configuración EF de documentos, kardex y consecutivos + migración inicial
-- [ ] T019 [US2] Repositorio con bloqueo `FOR UPDATE` de productos y generador de consecutivos
-- [ ] T020 [US2] `ServicioCompras` (crear, editar, eliminar, confirmar, anular) + `ComprasController`
+- [X] T018 [US2] Configuración EF de documentos, kardex y consecutivos + migración inicial
+- [X] T019 [US2] Repositorio con bloqueo `FOR UPDATE` de productos y generador de consecutivos
+- [X] T020 [US2] `ServicioCompras` (crear, editar, eliminar, confirmar, anular) + `ComprasController`
 
 ## Phase 6: US3 Ventas (P1)
 
 - [X] T021 [US3] Entidades `Venta`/`LineaVenta` (validación de stock de todas las líneas, costo capturado)
 - [X] T022 [P] [US3] Pruebas unitarias de ventas
-- [ ] T023 [US3] `ServicioVentas` + `VentasController`
-- [ ] T024 [US3] Pruebas de integración: flujo completo y concurrencia de dos ventas simultáneas
+- [X] T023 [US3] `ServicioVentas` + `VentasController`
+- [X] T024 [US3] Pruebas de integración: flujo completo y concurrencia de dos ventas simultáneas
 
 ## Phase 7: US4 Kardex y resumen (P2)
 
-- [ ] T025 [US4] Consultas de kardex por producto y resumen de inventario + endpoints
-- [ ] T026 [US4] Datos de ejemplo (semilla) en desarrollo
+- [X] T025 [US4] Consultas de kardex por producto y resumen de inventario + endpoints
+- [X] T026 [US4] Datos de ejemplo (semilla) en desarrollo
 
 ## Phase 8: Frontend
 
