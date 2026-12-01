@@ -37,14 +37,14 @@ valorInventario, bajoStockMinimo, activo }`
 
 ## Compras y ventas
 
-Mismo contrato para `/compras` y `/ventas` (en ventas el tercero es `clienteId` y la línea usa
-`precioUnitario`; en compras `proveedorId` y `costoUnitario`).
+Mismo contrato para `/compras` y `/ventas`. El tercero es `terceroId` (debe ser proveedor en compras
+y cliente en ventas) y cada línea usa `valorUnitario` (costo en compras, precio en ventas).
 
 | Método | Ruta | Descripción |
 |--------|------|-------------|
 | GET | `/compras?estado=` | Lista resumida |
 | GET | `/compras/{id}` | Detalle con líneas |
-| POST | `/compras` | Crea en Borrador `{ proveedorId, observaciones?, lineas: [{ productoId, cantidad, costoUnitario }] }` → 201 |
+| POST | `/compras` | Crea en Borrador `{ terceroId, observaciones?, lineas: [{ productoId, cantidad, valorUnitario }] }` → 201 |
 | PUT | `/compras/{id}` | Reemplaza encabezado y líneas (solo Borrador) |
 | DELETE | `/compras/{id}` | Elimina (solo Borrador) → 204 |
 | POST | `/compras/{id}/confirmar` | Confirma, asigna consecutivo y mueve inventario |
